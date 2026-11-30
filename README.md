@@ -102,5 +102,7 @@ Full setup: [docs/development.md](docs/development.md) · Deployment: [docs/depl
 
 ## Licence
 
+Built by **[Amrita Chandra Das](https://amrita.bd)**. More about this project: [amrita.bd/sms-bridge.html](https://amrita.bd/sms-bridge.html).
+
 Copyright © 2026 Amrita Chandra Das. All rights reserved. The source is shown here as a portfolio
 project; it may not be copied, modified or redistributed without permission. See [LICENSE](LICENSE).
